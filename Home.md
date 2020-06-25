@@ -1,4 +1,4 @@
-## What is SWGOH Counters?
+## What is MSF Counters?
 A counter team reference guide for the mobile game Star Wars: Galaxy of Heroes.
 
 ## Purpose
