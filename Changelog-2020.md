@@ -1,3 +1,21 @@
+### June 29, 2020
+- added general counter strategies for the following teams:
+  - A.I.M.
+  - B.K.T.
+  - Brawlers (w/ Capt Marvel)
+  - Brotherhood (New)
+  - Fantastic 4
+  - Guardians of the Galaxy
+  - Inhumans
+  - Kree
+  - Marauders
+  - Power Armor
+  - Sinister 6
+  - Spiderverse
+  - Supernatural
+  - Wakandans
+  - X-Men (w/ Cyclops)
+
 ### June 28, 2020
 - added descriptions for the following teams:
   - Asgardians
